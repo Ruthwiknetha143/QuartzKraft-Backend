@@ -21,7 +21,7 @@ from schemas import ContactForm
 
 load_dotenv()
 
-Base.metadata.create_all(bind=engine)
+# Base.metadata.create_all(bind=engine)
 
 resend.api_key = os.getenv("EMAIL_API")
 app = FastAPI()
